@@ -94,5 +94,5 @@ create policy "anyone can add" on public.scores for insert to anon with check (t
 
 ---
 
-**Made by Nishu**, developer and AI engineer in the making.
+**Made by Me**, developer and AI engineer in the making.
 Think you know me? **Prove it.** 👻
