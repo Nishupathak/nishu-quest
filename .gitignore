@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+*.log
+
+# private files
+.env
+.env.*
+*.local
+
+# editor and system files
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+
+.vercel

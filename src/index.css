@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+html, body, #root {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  touch-action: none;
+  background: #05040d;
+  font-family: "Courier New", monospace;
+}
+
+canvas { image-rendering: pixelated; }
